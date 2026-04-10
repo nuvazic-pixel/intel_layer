@@ -1,0 +1,22 @@
+# Virtual env
+venv/
+jarvis_env/
+core/jarvis_env/
+
+# Python
+__pycache__/
+*.pyc
+
+# AI / heavy
+models/
+*.pt
+*.bin
+
+# audio
+*.wav
+
+# env
+.env
+
+# system
+*.log
